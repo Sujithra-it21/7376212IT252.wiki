@@ -25,5 +25,6 @@ g
 
 10)pushed the file in github repo successfully
 
+![image](https://github.com/Sujithra-it21/7376212IT252/assets/95180470/a45f192c-6564-46ac-bac5-c5e080a2974e)
 
 
